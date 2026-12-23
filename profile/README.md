@@ -8,9 +8,17 @@
   <a href="https://x.com/usegipyu/status/2135594985395196412">Watch the film</a>
 </p>
 
-## The red jacket
+<p align="center">
+  <a href="https://github.com/gipyu/gipyu/actions/workflows/ci.yml"><img src="https://github.com/gipyu/gipyu/actions/workflows/ci.yml/badge.svg?branch=stable" height="22" alt="Developer Kit CI" /></a>
+  <a href="https://github.com/gipyu/gipyu/releases/latest"><img src="https://raw.githubusercontent.com/gipyu/gipyu/stable/docs/brand/release.svg" alt="Developer Kit release" /></a>
+  <a href="https://github.com/gipyu/gipyu/blob/stable/LICENSE"><img src="https://raw.githubusercontent.com/gipyu/gipyu/stable/docs/brand/license.svg" alt="Developer Kit code under MIT" /></a>
+  <a href="https://github.com/gipyu/gipyu/blob/stable/docs/models.md"><img src="https://raw.githubusercontent.com/gipyu/gipyu/stable/docs/brand/models.svg" alt="4 WebGPU models" /></a>
+  <a href="https://github.com/gipyu/gipyu#local-api"><img src="https://raw.githubusercontent.com/gipyu/gipyu/stable/docs/brand/clients.svg" alt="Python and TypeScript clients" /></a>
+</p>
 
-Keep the photographer in color. Turn the wall behind her black and white. Try it on your GPU.
+## Try the red jacket demo
+
+Ask a model about the photo brief, then keep the photographer in color and turn the wall behind her black and white.
 
 <p align="center">
   <a href="https://gipyu.app/lab?example=portrait"><img src="https://raw.githubusercontent.com/gipyu/.github/stable/profile/art/brief.webp" width="32%" alt="Open the photo brief in Model Lab" /></a>
@@ -24,10 +32,11 @@ Keep the photographer in color. Turn the wall behind her black and white. Try it
 
 ## Developer Kit
 
-[**gipyu/gipyu**](https://github.com/gipyu/gipyu) &nbsp;·&nbsp; Run a GGUF model on your GPU and call it from your own code.
+Start with the [Developer Kit](https://github.com/gipyu/gipyu). Run a GGUF model locally or try the browser model selector without downloading any weights.
 
-- [Start the local API](https://github.com/gipyu/gipyu#quick-start), then get a full reply in [Python](https://github.com/gipyu/gipyu/blob/HEAD/examples/chat.py) or stream it in [TypeScript](https://github.com/gipyu/gipyu/blob/HEAD/examples/chat.ts).
+- [Explore four device profiles](https://github.com/gipyu/gipyu/blob/stable/docs/models.md) with `npm run model:choice`.
+- [Start the local API](https://github.com/gipyu/gipyu#quick-start), then get a full reply in [Python](https://github.com/gipyu/gipyu/blob/stable/examples/chat.py) or stream it in [TypeScript](https://github.com/gipyu/gipyu/blob/stable/examples/chat.ts).
 - [Compare two models](https://github.com/gipyu/gipyu#model-checks) against the same prompts before switching.
-- [Generate responsive images](https://github.com/gipyu/gipyu/blob/HEAD/docs/images.md) and HTML from a single photo. No model required.
+- [Generate responsive images](https://github.com/gipyu/gipyu/blob/stable/docs/images.md) and HTML from a single photo. No model required.
 
-[API reference](https://github.com/gipyu/gipyu/blob/HEAD/docs/api.md) · [Architecture](https://github.com/gipyu/gipyu/blob/HEAD/docs/architecture.md) · [Roadmap](https://gipyu.app/roadmap) · [@usegipyu](https://x.com/usegipyu)
+[Quick starts in eight languages](https://github.com/gipyu/gipyu#readme) · [API](https://github.com/gipyu/gipyu/blob/stable/docs/api.md) · [Troubleshooting](https://github.com/gipyu/gipyu/blob/stable/SUPPORT.md) · [Roadmap](https://gipyu.app/roadmap) · [@usegipyu](https://x.com/usegipyu)
